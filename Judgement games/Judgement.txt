@@ -1,0 +1,28 @@
+Name of the Game: Judgement
+Number of Players: 4
+Played using standard deck of 52 cards, no jokers or wide cards
+Number of Rounds: 12
+Basics of each Round
+- First round:  each player gets random 13 cards, Trump: Spade
+- Second round: each player gets random 12 cards, Trump: Diamond
+- Third Round: each player gets random 11 cards, Trump: Club
+- Fourth Round: each player gets 10 cards, Trump: Hearts
+- Fifth Round: each player gets 9 cards, Trump: No Trump
+- This pattern repeats till each player gets two cards
+
+Basics of game play for each round:
+- For first round, the player starting is randomly determined, subsequent rounds next player starts game in clockwise fashion
+- At the start of the round: First three players call out the number of hands (Tricks) they intends to make, 
+  the fourth player cannot call number of tricks that allows all player to make exact number of tricks they called, 
+  e.g., in first round, total number of tricks cannot add up to 13
+
+- Standard rules of winning a hand/trick are used including for no trump scenario, the player winning the hand will lead the next turn
+
+- Scoring: Player winning exact number of hands he/she called will get 10+ "number of hands called", a player NOT making exact number of hands called will get zero points
+Initial goal: One player hosts the game on their computer, invites other 3 remote players using browser, no rules are enforced. 
+If a player makes mistake, the player is allowed to correct the move
+Total score of each player is displayed at all time.
+Longer term goal: enforce rules of the game
+
+Dev environment:
+VS Code on Windows 11, it has python installed... open to using other IDE
